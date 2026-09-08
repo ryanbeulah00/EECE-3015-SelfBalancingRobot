@@ -6905,7 +6905,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "PCAP_8x112_PAN"
+		(property "Footprint" "Eigenpi:capacitor_electrolytic_8x112_Footprint"
 			(at 229.362 105.41 0)
 			(hide yes)
 			(show_name no)

@@ -1,0 +1,2777 @@
+(export
+	(version "E")
+	(design
+		(source "D:\\College\\EECE3015\\EECE-3015-SelfBalancingRobot\\EECE 3710 Balancing Robot.kicad_sch")
+		(date "2026-09-07T15:16:01")
+		(tool "Eeschema 10.0.6")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "Self Balancing Robot 3015")
+				(company "BeulahMoscianoDesigns")
+				(rev "1.0")
+				(date "2026-09-03")
+				(source "EECE 3710 Balancing Robot.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "A1")
+			(value "DRV8825 Right")
+			(footprint "Module:Pololu_Breakout-16_15.2x20.3mm")
+			(datasheet "https://www.pololu.com/product/2982")
+			(description "Pololu Breakout Board, Stepper Driver DRV8825")
+			(fields
+				(field
+					(name "Footprint") "Module:Pololu_Breakout-16_15.2x20.3mm")
+				(field
+					(name "Datasheet") "https://www.pololu.com/product/2982")
+				(field
+					(name "Description") "Pololu Breakout Board, Stepper Driver DRV8825")
+			)
+			(libsource
+				(lib "Driver_Motor")
+				(part "Pololu_Breakout_DRV8825")
+				(description "Pololu Breakout Board, Stepper Driver DRV8825")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "EECE 3710 Balancing Robot.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Pololu Breakout Board Stepper Driver DRV8825")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pololu*Breakout*15.2x20.3mm*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f48ebf37-db8b-4ac0-ba37-007f8d7dd3f9")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "A2")
+			(value "DRV8825 Left")
+			(footprint "Module:Pololu_Breakout-16_15.2x20.3mm")
+			(datasheet "https://www.pololu.com/product/2982")
+			(description "Pololu Breakout Board, Stepper Driver DRV8825")
+			(fields
+				(field
+					(name "Footprint") "Module:Pololu_Breakout-16_15.2x20.3mm")
+				(field
+					(name "Datasheet") "https://www.pololu.com/product/2982")
+				(field
+					(name "Description") "Pololu Breakout Board, Stepper Driver DRV8825")
+			)
+			(libsource
+				(lib "Driver_Motor")
+				(part "Pololu_Breakout_DRV8825")
+				(description "Pololu Breakout Board, Stepper Driver DRV8825")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "EECE 3710 Balancing Robot.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "Pololu Breakout Board Stepper Driver DRV8825")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pololu*Breakout*15.2x20.3mm*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "bba16328-1c3b-483f-989f-6a4a45e1efd6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C1")
+			(value "capacitor_electrolytic_100uF")
+			(datasheet "ECA-1HM101")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "ECA-1HM101")
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Eigenpi")
+				(part "capacitor_electrolytic_100uF")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "EECE 3710 Balancing Robot.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "ECA-1HM101")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "PCAP_8x112_PAN")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "e7217de9-421d-4e75-9c93-f653028050a8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "1N4001")
+			(footprint "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal")
+			(datasheet "http://www.vishay.com/docs/88503/1n4001.pdf")
+			(description "50V 1A General Purpose Rectifier Diode, DO-41")
+			(fields
+				(field
+					(name "Sim.Device") "D")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+				(field
+					(name "Footprint") "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet") "http://www.vishay.com/docs/88503/1n4001.pdf")
+				(field
+					(name "Description") "50V 1A General Purpose Rectifier Diode, DO-41")
+			)
+			(libsource
+				(lib "Diode")
+				(part "1N4001")
+				(description "50V 1A General Purpose Rectifier Diode, DO-41")
+			)
+			(property
+				(name "Sim.Device")
+				(value "D")
+			)
+			(property
+				(name "Sim.Pins")
+				(value "1=K 2=A")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "EECE 3710 Balancing Robot.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "D*DO?41*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "32a1378f-af00-4363-b865-ee67803dfc2d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "HM10-BT-Module1")
+			(value "~")
+			(footprint "Eigenpi:HM10-BT-Module")
+			(fields
+				(field
+					(name "Footprint") "Eigenpi:HM10-BT-Module")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Eigenpi")
+				(part "HM10_BT_Module")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "EECE 3710 Balancing Robot.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5a295fbf-1106-4d18-98ff-d017005977de")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "Right Stepper Motor Connector")
+			(footprint "SparkFun-Connector:1x04_P2.54mm")
+			(description "Basic 0.1\" PTH")
+			(fields
+				(field
+					(name "Footprint") "SparkFun-Connector:1x04_P2.54mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Basic 0.1\" PTH")
+			)
+			(libsource
+				(lib "symbols")
+				(part "Conn_01x04_P2.54mm")
+				(description "Basic 0.1\" PTH")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "EECE 3710 Balancing Robot.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "SparkFun connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "eed42efa-6774-46b1-a1ea-d3a2763ee323")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "Conn_01x02")
+			(footprint "SparkFun-Connector:1x02_P2.54mm")
+			(description "Basic 0.1\" PTH")
+			(fields
+				(field
+					(name "Footprint") "SparkFun-Connector:1x02_P2.54mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Basic 0.1\" PTH")
+			)
+			(libsource
+				(lib "symbols")
+				(part "Conn_01x02_P2.54mm")
+				(description "Basic 0.1\" PTH")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "EECE 3710 Balancing Robot.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "SparkFun connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f63657bf-d41a-4a63-a732-85c0b9165693")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J3")
+			(value "Left Stepper Motor Connector")
+			(footprint "SparkFun-Connector:1x04_P2.54mm")
+			(description "Basic 0.1\" PTH")
+			(fields
+				(field
+					(name "Footprint") "SparkFun-Connector:1x04_P2.54mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Basic 0.1\" PTH")
+			)
+			(libsource
+				(lib "symbols")
+				(part "Conn_01x04_P2.54mm")
+				(description "Basic 0.1\" PTH")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "EECE 3710 Balancing Robot.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "SparkFun connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "356ef63c-47a4-4597-a92a-2574878987ff")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Mini-DC-DC-Converter1")
+			(value "~")
+			(footprint "Eigenpi:Mini-DC-DC-Converter-Footprint")
+			(fields
+				(field
+					(name "Footprint") "Eigenpi:Mini-DC-DC-Converter-Footprint")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Eigenpi")
+				(part "Converter_DC_DC_Module")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "EECE 3710 Balancing Robot.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4442db3a-a20a-469c-be55-5fe546cbf636")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "MPU-6050-Module1")
+			(value "~")
+			(footprint "Eigenpi:MPU-6050-8_16x20.3mm")
+			(fields
+				(field
+					(name "Footprint") "Eigenpi:MPU-6050-8_16x20.3mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Eigenpi")
+				(part "MPU6050_Module")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "EECE 3710 Balancing Robot.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "c1960f53-b4d4-4583-b012-5a7f02f64beb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "Power_Switch1")
+			(value "~")
+			(footprint "Eigenpi:Power-Switch-Footprint")
+			(fields
+				(field
+					(name "Footprint") "Eigenpi:Power-Switch-Footprint")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Eigenpi")
+				(part "Power_Switch_2A_DC")
+				(description "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "EECE 3710 Balancing Robot.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "36f0eaad-60cc-4ec9-8c99-c596db8ffdac")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "2.2k")
+			(footprint "SparkFun-Resistor:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(datasheet "https://www.yageogroup.com/content/Resource%20Library/Datasheet/YAGEO-CFR_DATASHEET.pdf")
+			(description "Resistor Axial PTH")
+			(fields
+				(field
+					(name "PROD_ID") "RES-08375")
+				(field
+					(name "Footprint") "SparkFun-Resistor:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet") "https://www.yageogroup.com/content/Resource%20Library/Datasheet/YAGEO-CFR_DATASHEET.pdf")
+				(field
+					(name "Description") "Resistor Axial PTH")
+			)
+			(libsource
+				(lib "symbols")
+				(part "10k_Axial_1/6W")
+				(description "Resistor Axial PTH")
+			)
+			(property
+				(name "PROD_ID")
+				(value "RES-08375")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "EECE 3710 Balancing Robot.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "SparkFun R res resistor PTH axial")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "157b7bdb-da2b-4afc-9ec2-2577f1c7c713")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "3.3k")
+			(footprint "SparkFun-Resistor:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(datasheet "https://www.yageogroup.com/content/Resource%20Library/Datasheet/YAGEO-CFR_DATASHEET.pdf")
+			(description "Resistor Axial PTH")
+			(fields
+				(field
+					(name "PROD_ID") "RES-08375")
+				(field
+					(name "Footprint") "SparkFun-Resistor:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet") "https://www.yageogroup.com/content/Resource%20Library/Datasheet/YAGEO-CFR_DATASHEET.pdf")
+				(field
+					(name "Description") "Resistor Axial PTH")
+			)
+			(libsource
+				(lib "symbols")
+				(part "10k_Axial_1/6W")
+				(description "Resistor Axial PTH")
+			)
+			(property
+				(name "PROD_ID")
+				(value "RES-08375")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "EECE 3710 Balancing Robot.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "SparkFun R res resistor PTH axial")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "f57c7c9e-ca49-4a89-9257-b3396b333d5d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "4.7K")
+			(footprint "SparkFun-Resistor:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+			(datasheet "https://www.yageogroup.com/content/Resource%20Library/Datasheet/YAGEO-CFR_DATASHEET.pdf")
+			(description "Resistor Axial PTH")
+			(fields
+				(field
+					(name "PROD_ID") "RES-08375")
+				(field
+					(name "Footprint") "SparkFun-Resistor:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet") "https://www.yageogroup.com/content/Resource%20Library/Datasheet/YAGEO-CFR_DATASHEET.pdf")
+				(field
+					(name "Description") "Resistor Axial PTH")
+			)
+			(libsource
+				(lib "symbols")
+				(part "10k_Axial_1/6W")
+				(description "Resistor Axial PTH")
+			)
+			(property
+				(name "PROD_ID")
+				(value "RES-08375")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "EECE 3710 Balancing Robot.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "SparkFun R res resistor PTH axial")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "5f8acec6-844f-42cc-bf1c-a5368a81266c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "ST1")
+			(value "Standoff")
+			(footprint "SparkFun-Hardware:Standoff")
+			(description "Drill holes for mechanically mounting via screws, standoffs, etc.")
+			(fields
+				(field
+					(name "Footprint") "SparkFun-Hardware:Standoff")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Drill holes for mechanically mounting via screws, standoffs, etc.")
+			)
+			(libsource
+				(lib "symbols")
+				(part "Standoff")
+				(description "Drill holes for mechanically mounting via screws, standoffs, etc.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "EECE 3710 Balancing Robot.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "SparkFun #4 screw stand off")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Fiducial*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "4ce7071f-3bc7-495e-9359-1efbc0f74e18")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "ST2")
+			(value "Standoff")
+			(footprint "SparkFun-Hardware:Standoff")
+			(description "Drill holes for mechanically mounting via screws, standoffs, etc.")
+			(fields
+				(field
+					(name "Footprint") "SparkFun-Hardware:Standoff")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Drill holes for mechanically mounting via screws, standoffs, etc.")
+			)
+			(libsource
+				(lib "symbols")
+				(part "Standoff")
+				(description "Drill holes for mechanically mounting via screws, standoffs, etc.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "EECE 3710 Balancing Robot.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "SparkFun #4 screw stand off")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Fiducial*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "03f90b09-f72e-4c05-a9c1-f504c3448b14")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "ST3")
+			(value "Standoff")
+			(footprint "SparkFun-Hardware:Standoff")
+			(description "Drill holes for mechanically mounting via screws, standoffs, etc.")
+			(fields
+				(field
+					(name "Footprint") "SparkFun-Hardware:Standoff")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Drill holes for mechanically mounting via screws, standoffs, etc.")
+			)
+			(libsource
+				(lib "symbols")
+				(part "Standoff")
+				(description "Drill holes for mechanically mounting via screws, standoffs, etc.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "EECE 3710 Balancing Robot.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "SparkFun #4 screw stand off")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Fiducial*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "cd1ac6aa-cfd8-4627-9886-d4901214f15b")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "ST4")
+			(value "Standoff")
+			(footprint "SparkFun-Hardware:Standoff")
+			(description "Drill holes for mechanically mounting via screws, standoffs, etc.")
+			(fields
+				(field
+					(name "Footprint") "SparkFun-Hardware:Standoff")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Drill holes for mechanically mounting via screws, standoffs, etc.")
+			)
+			(libsource
+				(lib "symbols")
+				(part "Standoff")
+				(description "Drill holes for mechanically mounting via screws, standoffs, etc.")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "EECE 3710 Balancing Robot.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "SparkFun #4 screw stand off")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Fiducial*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7d669e8f-86ec-4753-bd38-dcdaf8882bc3")
+			(units
+				(unit
+					(name "A")
+					(pins)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "Arduino Pro Mini")
+			(footprint "Eigenpi:Arduino_Pro_Mini_Footprint")
+			(description "Small Thin Arduino with ADC and I2C pins")
+			(fields
+				(field
+					(name "SKU")
+				)
+				(field
+					(name "Footprint") "Eigenpi:Arduino_Pro_Mini_Footprint")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Small Thin Arduino with ADC and I2C pins")
+			)
+			(libsource
+				(lib "Eigenpi")
+				(part "Arduino_Pro_Mini")
+				(description "Small Thin Arduino with ADC and I2C pins")
+			)
+			(property
+				(name "SKU")
+				(value "")
+			)
+			(property
+				(name "Sheetname")
+				(value "Root")
+			)
+			(property
+				(name "Sheetfile")
+				(value "EECE 3710 Balancing Robot.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "SparkFun Arduino Pro Mini")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "7cac508a-31a5-451c-85a4-573b2df53d67")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "25")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Diode")
+			(part "1N4001")
+			(description "50V 1A General Purpose Rectifier Diode, DO-41")
+			(docs "http://www.vishay.com/docs/88503/1n4001.pdf")
+			(footprints
+				(fp "D*DO?41*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "1N4001")
+				(field
+					(name "Footprint") "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet") "http://www.vishay.com/docs/88503/1n4001.pdf")
+				(field
+					(name "Description") "50V 1A General Purpose Rectifier Diode, DO-41")
+				(field
+					(name "Sim.Device") "D")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Driver_Motor")
+			(part "Pololu_Breakout_DRV8825")
+			(description "Pololu Breakout Board, Stepper Driver DRV8825")
+			(docs "https://www.pololu.com/product/2982")
+			(footprints
+				(fp "Pololu*Breakout*15.2x20.3mm*")
+			)
+			(fields
+				(field
+					(name "Reference") "A")
+				(field
+					(name "Value") "Pololu_Breakout_DRV8825")
+				(field
+					(name "Footprint") "Module:Pololu_Breakout-16_15.2x20.3mm")
+				(field
+					(name "Datasheet") "https://www.pololu.com/product/2982")
+				(field
+					(name "Description") "Pololu Breakout Board, Stepper Driver DRV8825")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "~{FLT}")
+					(type "output")
+				)
+				(pin
+					(num "3")
+					(name "A2")
+					(type "output")
+				)
+				(pin
+					(num "4")
+					(name "A1")
+					(type "output")
+				)
+				(pin
+					(num "5")
+					(name "B1")
+					(type "output")
+				)
+				(pin
+					(num "6")
+					(name "B2")
+					(type "output")
+				)
+				(pin
+					(num "7")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "8")
+					(name "VMOT")
+					(type "power_in")
+				)
+				(pin
+					(num "9")
+					(name "~{EN}")
+					(type "input")
+				)
+				(pin
+					(num "10")
+					(name "M0")
+					(type "input")
+				)
+				(pin
+					(num "11")
+					(name "M1")
+					(type "input")
+				)
+				(pin
+					(num "12")
+					(name "M2")
+					(type "input")
+				)
+				(pin
+					(num "13")
+					(name "~{RST}")
+					(type "input")
+				)
+				(pin
+					(num "14")
+					(name "~{SLP}")
+					(type "input")
+				)
+				(pin
+					(num "15")
+					(name "STEP")
+					(type "input")
+				)
+				(pin
+					(num "16")
+					(name "DIR")
+					(type "input")
+				)
+			)
+		)
+		(libpart
+			(lib "Eigenpi")
+			(part "Arduino_Pro_Mini")
+			(description "Small Thin Arduino with ADC and I2C pins")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "Arduino Pro Mini")
+				(field
+					(name "Footprint") "Eigenpi:Arduino_Pro_Mini_Footprint")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Small Thin Arduino with ADC and I2C pins")
+				(field
+					(name "SKU")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "TXO")
+					(type "output")
+				)
+				(pin
+					(num "2")
+					(name "RXI")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "~{RST}")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "5")
+					(name "D2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "6")
+					(name "~D3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "7")
+					(name "D4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "8")
+					(name "~D5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "9")
+					(name "~D6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "10")
+					(name "D7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "11")
+					(name "D8")
+					(type "bidirectional")
+				)
+				(pin
+					(num "12")
+					(name "~D9")
+					(type "bidirectional")
+				)
+				(pin
+					(num "13")
+					(name "~D10")
+					(type "bidirectional")
+				)
+				(pin
+					(num "14")
+					(name "~PICO")
+					(type "bidirectional")
+				)
+				(pin
+					(num "15")
+					(name "POCI")
+					(type "bidirectional")
+				)
+				(pin
+					(num "16")
+					(name "SCK")
+					(type "bidirectional")
+				)
+				(pin
+					(num "17")
+					(name "A0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "18")
+					(name "A1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "19")
+					(name "A2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "20")
+					(name "A3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "21")
+					(name "VCC")
+					(type "power_in")
+				)
+				(pin
+					(num "22")
+					(name "~{RST}")
+					(type "input")
+				)
+				(pin
+					(num "23")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "24")
+					(name "RAW")
+					(type "power_in")
+				)
+				(pin
+					(num "25")
+					(name "A6")
+					(type "input")
+				)
+				(pin
+					(num "26")
+					(name "A7")
+					(type "input")
+				)
+				(pin
+					(num "27")
+					(name "A4/SDA")
+					(type "bidirectional")
+				)
+				(pin
+					(num "28")
+					(name "A5/SCL")
+					(type "bidirectional")
+				)
+			)
+		)
+		(libpart
+			(lib "Eigenpi")
+			(part "Converter_DC_DC_Module")
+			(fields
+				(field
+					(name "Reference") "Mini-DC-DC-Converter")
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint") "Eigenpi:Mini-DC-DC-Converter-Footprint")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "In+")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "In-")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "Out+")
+					(type "output")
+				)
+				(pin
+					(num "4")
+					(name "Out-")
+					(type "output")
+				)
+			)
+		)
+		(libpart
+			(lib "Eigenpi")
+			(part "HM10_BT_Module")
+			(fields
+				(field
+					(name "Reference") "HM10-BT-Module")
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint") "Eigenpi:HM10-BT-Module")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VCC")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "TXD")
+					(type "output")
+				)
+				(pin
+					(num "4")
+					(name "RXD")
+					(type "input")
+				)
+			)
+		)
+		(libpart
+			(lib "Eigenpi")
+			(part "MPU6050_Module")
+			(fields
+				(field
+					(name "Reference") "MPU-6050-Module")
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint") "Eigenpi:MPU-6050-8_16x20.3mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VCC")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "SCL")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "SDA")
+					(type "bidirectional")
+				)
+				(pin
+					(num "5")
+					(name "XDA")
+					(type "output")
+				)
+				(pin
+					(num "6")
+					(name "XCL")
+					(type "output")
+				)
+				(pin
+					(num "7")
+					(name "AD0")
+					(type "input")
+				)
+				(pin
+					(num "8")
+					(name "INT")
+					(type "output")
+				)
+			)
+		)
+		(libpart
+			(lib "Eigenpi")
+			(part "Power_Switch_2A_DC")
+			(fields
+				(field
+					(name "Reference") "Power_Switch1")
+				(field
+					(name "Value")
+				)
+				(field
+					(name "Footprint") "Eigenpi:Power-Switch-Footprint")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "NC")
+					(type "bidirectional")
+				)
+				(pin
+					(num "2")
+					(name "COM")
+					(type "power_out")
+				)
+				(pin
+					(num "3")
+					(name "NO")
+					(type "bidirectional")
+				)
+			)
+		)
+		(libpart
+			(lib "Eigenpi")
+			(part "capacitor_electrolytic_100uF")
+			(docs "ECA-1HM101")
+			(footprints
+				(fp "PCAP_8x112_PAN")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "capacitor_electrolytic_100uF")
+				(field
+					(name "Footprint") "PCAP_8x112_PAN")
+				(field
+					(name "Datasheet") "ECA-1HM101")
+				(field
+					(name "Description")
+				)
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "unspecified")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "unspecified")
+				)
+			)
+		)
+		(libpart
+			(lib "symbols")
+			(part "10k_Axial_1/6W")
+			(description "Resistor Axial PTH")
+			(docs "https://www.yageogroup.com/content/Resource%20Library/Datasheet/YAGEO-CFR_DATASHEET.pdf")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "10k")
+				(field
+					(name "Footprint") "SparkFun-Resistor:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal")
+				(field
+					(name "Datasheet") "https://www.yageogroup.com/content/Resource%20Library/Datasheet/YAGEO-CFR_DATASHEET.pdf")
+				(field
+					(name "Description") "Resistor Axial PTH")
+				(field
+					(name "PROD_ID") "RES-08375")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "symbols")
+			(part "Conn_01x02_P2.54mm")
+			(description "Basic 0.1\" PTH")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x02")
+				(field
+					(name "Footprint") "SparkFun-Connector:1x02_P2.54mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Basic 0.1\" PTH")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "symbols")
+			(part "Conn_01x04_P2.54mm")
+			(description "Basic 0.1\" PTH")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x04")
+				(field
+					(name "Footprint") "SparkFun-Connector:1x04_P2.54mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Basic 0.1\" PTH")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "symbols")
+			(part "Standoff")
+			(description "Drill holes for mechanically mounting via screws, standoffs, etc.")
+			(footprints
+				(fp "Fiducial*")
+			)
+			(fields
+				(field
+					(name "Reference") "ST")
+				(field
+					(name "Value") "Standoff")
+				(field
+					(name "Footprint") "SparkFun-Hardware:Standoff")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Drill holes for mechanically mounting via screws, standoffs, etc.")
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Diode")
+			(uri "${KICAD10_SYMBOL_DIR}/Diode.kicad_sym")
+		)
+		(library
+			(logical "Driver_Motor")
+			(uri "${KICAD10_SYMBOL_DIR}/Driver_Motor.kicad_sym")
+		)
+		(library
+			(logical "Eigenpi")
+			(uri "D:/College/EECE3015/Kicad Library/Eigenpi-KiCad-Libs-main/symbols/Eigenpi.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "/BAT")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Power_Switch1")
+				(pin "3")
+				(pinfunction "NO_3")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "2")
+			(name "/Black_L")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "3")
+				(pinfunction "A2_3")
+				(pintype "output")
+			)
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "/Black_R")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "3")
+				(pinfunction "A2_3")
+				(pintype "output")
+			)
+			(node
+				(ref "J3")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "/Blue_L")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "6")
+				(pinfunction "B2_6")
+				(pintype "output")
+			)
+			(node
+				(ref "J1")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "/Blue_R")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "6")
+				(pinfunction "B2_6")
+				(pintype "output")
+			)
+			(node
+				(ref "J3")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "/Green_L")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "4")
+				(pinfunction "A1_4")
+				(pintype "output")
+			)
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "/Green_R")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "4")
+				(pinfunction "A1_4")
+				(pintype "output")
+			)
+			(node
+				(ref "J3")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "/Red_L")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "5")
+				(pinfunction "B1_5")
+				(pintype "output")
+			)
+			(node
+				(ref "J1")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "/Red_R")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "5")
+				(pinfunction "B1_5")
+				(pintype "output")
+			)
+			(node
+				(ref "J3")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "/UNREG_VDD")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "8")
+				(pinfunction "VMOT_8")
+				(pintype "power_in")
+			)
+			(node
+				(ref "A2")
+				(pin "8")
+				(pinfunction "VMOT_8")
+				(pintype "power_in")
+			)
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "Mini-DC-DC-Converter1")
+				(pin "1")
+				(pinfunction "In+_1")
+				(pintype "input")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "A1")
+				(pin "7")
+				(pinfunction "GND_7")
+				(pintype "power_in")
+			)
+			(node
+				(ref "A2")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "A2")
+				(pin "7")
+				(pinfunction "GND_7")
+				(pintype "power_in")
+			)
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "unspecified")
+			)
+			(node
+				(ref "HM10-BT-Module1")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "input")
+			)
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "MPU-6050-Module1")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "input")
+			)
+			(node
+				(ref "Mini-DC-DC-Converter1")
+				(pin "2")
+				(pinfunction "In-_2")
+				(pintype "input")
+			)
+			(node
+				(ref "Mini-DC-DC-Converter1")
+				(pin "4")
+				(pinfunction "Out-_4")
+				(pintype "output")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "23")
+				(pinfunction "GND_23")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "GND_4")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "12")
+			(name "Net-(A1-DIR)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "16")
+				(pinfunction "DIR_16")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "~D5_8")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "13")
+			(name "Net-(A1-STEP)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "15")
+				(pinfunction "STEP_15")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "D4_7")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "14")
+			(name "Net-(A2-DIR)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "16")
+				(pinfunction "DIR_16")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "~D3_6")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "15")
+			(name "Net-(A2-STEP)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "15")
+				(pinfunction "STEP_15")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "D2_5")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "16")
+			(name "Net-(D1-A)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "Power_Switch1")
+				(pin "2")
+				(pinfunction "COM_2")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "17")
+			(name "Net-(HM10-BT-Module1-RXD)")
+			(class "Default")
+			(node
+				(ref "HM10-BT-Module1")
+				(pin "4")
+				(pinfunction "RXD_4")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "TXO_1")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "18")
+			(name "Net-(HM10-BT-Module1-TXD)")
+			(class "Default")
+			(node
+				(ref "HM10-BT-Module1")
+				(pin "3")
+				(pinfunction "TXD_3")
+				(pintype "output")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "Net-(MPU-6050-Module1-SCL)")
+			(class "Default")
+			(node
+				(ref "MPU-6050-Module1")
+				(pin "3")
+				(pinfunction "SCL_3")
+				(pintype "input")
+			)
+			(node
+				(ref "U1")
+				(pin "28")
+				(pinfunction "A5/SCL_28")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "20")
+			(name "Net-(MPU-6050-Module1-SDA)")
+			(class "Default")
+			(node
+				(ref "MPU-6050-Module1")
+				(pin "4")
+				(pinfunction "SDA_4")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U1")
+				(pin "27")
+				(pinfunction "A4/SDA_27")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "21")
+			(name "Net-(U1-A0)")
+			(class "Default")
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "17")
+				(pinfunction "A0_17")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "22")
+			(name "Net-(U1-RXI)")
+			(class "Default")
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "RXI_2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "23")
+			(name "VCC")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "11")
+				(pinfunction "M1_11")
+				(pintype "input")
+			)
+			(node
+				(ref "A1")
+				(pin "13")
+				(pinfunction "~{RST}_13")
+				(pintype "input")
+			)
+			(node
+				(ref "A1")
+				(pin "14")
+				(pinfunction "~{SLP}_14")
+				(pintype "input")
+			)
+			(node
+				(ref "A2")
+				(pin "11")
+				(pinfunction "M1_11")
+				(pintype "input")
+			)
+			(node
+				(ref "A2")
+				(pin "13")
+				(pinfunction "~{RST}_13")
+				(pintype "input")
+			)
+			(node
+				(ref "A2")
+				(pin "14")
+				(pinfunction "~{SLP}_14")
+				(pintype "input")
+			)
+			(node
+				(ref "HM10-BT-Module1")
+				(pin "1")
+				(pinfunction "VCC_1")
+				(pintype "input")
+			)
+			(node
+				(ref "MPU-6050-Module1")
+				(pin "1")
+				(pinfunction "VCC_1")
+				(pintype "input")
+			)
+			(node
+				(ref "Mini-DC-DC-Converter1")
+				(pin "3")
+				(pinfunction "Out+_3")
+				(pintype "output")
+			)
+			(node
+				(ref "U1")
+				(pin "21")
+				(pinfunction "VCC_21")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "24")
+			(name "unconnected-(A1-M0-Pad10)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "10")
+				(pinfunction "M0_10")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "25")
+			(name "unconnected-(A1-M2-Pad12)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "12")
+				(pinfunction "M2_12")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "26")
+			(name "unconnected-(A1-~{EN}-Pad9)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "9")
+				(pinfunction "~{EN}_9")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "27")
+			(name "unconnected-(A1-~{FLT}-Pad2)")
+			(class "Default")
+			(node
+				(ref "A1")
+				(pin "2")
+				(pinfunction "~{FLT}_2")
+				(pintype "output+no_connect")
+			)
+		)
+		(net
+			(code "28")
+			(name "unconnected-(A2-M0-Pad10)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "10")
+				(pinfunction "M0_10")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "29")
+			(name "unconnected-(A2-M2-Pad12)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "12")
+				(pinfunction "M2_12")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "30")
+			(name "unconnected-(A2-~{EN}-Pad9)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "9")
+				(pinfunction "~{EN}_9")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "31")
+			(name "unconnected-(A2-~{FLT}-Pad2)")
+			(class "Default")
+			(node
+				(ref "A2")
+				(pin "2")
+				(pinfunction "~{FLT}_2")
+				(pintype "output+no_connect")
+			)
+		)
+		(net
+			(code "32")
+			(name "unconnected-(MPU-6050-Module1-AD0-Pad7)")
+			(class "Default")
+			(node
+				(ref "MPU-6050-Module1")
+				(pin "7")
+				(pinfunction "AD0_7")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "33")
+			(name "unconnected-(MPU-6050-Module1-INT-Pad8)")
+			(class "Default")
+			(node
+				(ref "MPU-6050-Module1")
+				(pin "8")
+				(pinfunction "INT_8")
+				(pintype "output+no_connect")
+			)
+		)
+		(net
+			(code "34")
+			(name "unconnected-(MPU-6050-Module1-XCL-Pad6)")
+			(class "Default")
+			(node
+				(ref "MPU-6050-Module1")
+				(pin "6")
+				(pinfunction "XCL_6")
+				(pintype "output+no_connect")
+			)
+		)
+		(net
+			(code "35")
+			(name "unconnected-(MPU-6050-Module1-XDA-Pad5)")
+			(class "Default")
+			(node
+				(ref "MPU-6050-Module1")
+				(pin "5")
+				(pinfunction "XDA_5")
+				(pintype "output+no_connect")
+			)
+		)
+		(net
+			(code "36")
+			(name "unconnected-(Power_Switch1-NC-Pad1)")
+			(class "Default")
+			(node
+				(ref "Power_Switch1")
+				(pin "1")
+				(pinfunction "NC_1")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "37")
+			(name "unconnected-(U1-A1-Pad18)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "18")
+				(pinfunction "A1_18")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "38")
+			(name "unconnected-(U1-A2-Pad19)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "19")
+				(pinfunction "A2_19")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "39")
+			(name "unconnected-(U1-A3-Pad20)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "20")
+				(pinfunction "A3_20")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "40")
+			(name "unconnected-(U1-A6-Pad25)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "25")
+				(pinfunction "A6_25")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "41")
+			(name "unconnected-(U1-A7-Pad26)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "26")
+				(pinfunction "A7_26")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "42")
+			(name "unconnected-(U1-D7-Pad10)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "10")
+				(pinfunction "D7_10")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "43")
+			(name "unconnected-(U1-D8-Pad11)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "11")
+				(pinfunction "D8_11")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "44")
+			(name "unconnected-(U1-POCI-Pad15)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "15")
+				(pinfunction "POCI_15")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "45")
+			(name "unconnected-(U1-RAW-Pad24)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "24")
+				(pinfunction "RAW_24")
+				(pintype "power_in+no_connect")
+			)
+		)
+		(net
+			(code "46")
+			(name "unconnected-(U1-SCK-Pad16)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "16")
+				(pinfunction "SCK_16")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "47")
+			(name "unconnected-(U1-~D6-Pad9)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "9")
+				(pinfunction "~D6_9")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "48")
+			(name "unconnected-(U1-~D9-Pad12)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "12")
+				(pinfunction "~D9_12")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "49")
+			(name "unconnected-(U1-~D10-Pad13)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "13")
+				(pinfunction "~D10_13")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "50")
+			(name "unconnected-(U1-~PICO-Pad14)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "14")
+				(pinfunction "~PICO_14")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "51")
+			(name "unconnected-(U1-~{RST}-Pad3)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "~{RST}_3")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "52")
+			(name "unconnected-(U1-~{RST}-Pad22)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "22")
+				(pinfunction "~{RST}_22")
+				(pintype "input+no_connect")
+			)
+		)
+	)
+)
